@@ -161,7 +161,7 @@ defmodule Rachel.MixProject do
       {:ex_doc, "~> 0.34", only: :dev, runtime: false},
 
       # Rate limiting
-      {:hammer, "~> 6.2"},
+      {:hammer, "~> 7.2"},
 
       # Error tracking
       {:sentry, "~> 10.0"},
