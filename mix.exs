@@ -164,7 +164,7 @@ defmodule Rachel.MixProject do
       {:hammer, "~> 6.2"},
 
       # Error tracking
-      {:sentry, "~> 10.0"},
+      {:sentry, "~> 11.0"},
       {:hackney, "~> 1.19"}
     ]
   end
